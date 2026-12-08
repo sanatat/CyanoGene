@@ -1,0 +1,17 @@
+{
+  "source": "https://raw.githubusercontent.com/jamesyoung93/FoxGenesApp/main/FOX_unknown_app_table_cleaned.csv",
+  "publication_doi": "10.1038/s41598-026-41873-w",
+  "source_sha256": "accde0020f8305a5a51515e8f45382c021c874ee1720f42968ac9e6f0b5625d8",
+  "input_sha256": "a4cc14915782158fe0f60a9794a418e313b72ee2f52b82929b0ac4643d9ae1dd",
+  "source_locus_column": "Annotation",
+  "source_score_column": "prob_ensemble_mean_no_position",
+  "usable_published_loci": 4151,
+  "conflicting_published_loci": 0,
+  "candidates": 81,
+  "matched": 58,
+  "priority_A_context_candidates": 15,
+  "priority_A_context_matched": 15,
+  "matched_top_decile": 10,
+  "priority_A_context_top_decile": 6,
+  "limitations": "Published FOX scores are ranking scores, not calibrated probabilities or experimental validation. The FOX model also uses GSE26633; overlap is not independent validation. Public app table is a subset; absence does not imply novelty or low score. Literature notes are selective, not systematic. Percentiles are relative to usable unique rows in this table."
+}

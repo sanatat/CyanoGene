@@ -1,0 +1,14 @@
+accession=GSE321668
+contrast=delta_nfsR_vs_WT
+design=~condition
+replicates_per_group=2
+genes_total=6147
+genes_modelled=5604
+genes_with_adjusted_pvalue=5604
+genes_FDR_lt_0.05=318
+up_FDR_and_abs_LFC_ge_1=142
+down_FDR_and_abs_LFC_ge_1=174
+VST_PC1_percent=58.454
+VST_PC2_percent=25.849
+candidate_threshold=FDR<0.05 and absolute estimated log2FC>=1 (descriptive effect-size filter, not a formal minimum-effect test)
+limitations=Two biological replicates per group; association only; no independent validation; no direct target or causal function claims.

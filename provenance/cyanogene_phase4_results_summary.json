@@ -1,0 +1,15 @@
+{
+  "all_candidates": 316,
+  "unknown_candidates": 81,
+  "priority_A": 56,
+  "priority_B": 25,
+  "priority_C": 0,
+  "unknown_candidates_with_4_of_4_direction_agreement": 81,
+  "duplicate_reference_loci_in_model": 0,
+  "rank_rule": "priority tier, ascending DESeq2 FDR, descending weakest directional pair, gene ID",
+  "input_sha256": {
+    "cyanogene_phase3_results/annotated_all.tsv": "0e1da75c7c407d2f5b3803e7c032debe59ee1ed641a4369acd396fe649892a08",
+    "cyanogene_phase2_results/normalized_counts.tsv": "5aa9051c49ef48e0c9167007df8cb01e7c230b462d99830d559a1f101f5861ff"
+  },
+  "limitations": "Same four samples as discovery; pairwise comparisons are dependent and not independent validation. Priority A is descriptive, not a formal minimum-effect test. Nominal Wald interval is not multiplicity adjusted. Annotation keywords do not establish novelty or gene function."
+}

@@ -1,0 +1,3 @@
+# Notice
+
+CyanoGene is a computational research portfolio attributed to Sana Tat, December 2026. The analysis scripts were prepared with AI assistance and executed and checked against actual outputs from the local workflow. The author should review the code, interpretations and attribution before public release. This draft does not grant a software license: the repository owner should explicitly choose one if desired. Third-party datasets, annotations, models and publications remain subject to their own terms. No third-party raw source files are included. No clinical, experimental or peer-reviewed validation is claimed.

@@ -1,0 +1,20 @@
+{
+  "accession": "GSE321668",
+  "input": "cyanogene_results/GSE321668_Raw_counts.tsv.gz",
+  "sha256": "c6ddfbb65ae03c00fbed55b9fb7834fd89451995bbf2437d33eaca7062bb0054",
+  "genes_total": 6147,
+  "genes_retained_cpm_filter": 5795,
+  "samples": 4,
+  "sample_counts": {
+    "WT_rep1": 5787469,
+    "WT_rep2": 5730330,
+    "2283_rep1": 9817233,
+    "2283_rep2": 2913724
+  },
+  "pca_variance_percent": [
+    58.15925803106356,
+    27.07654185140656
+  ],
+  "normalization": "CPM + log2(CPM+1), exploratory only",
+  "limitations": "Two replicates per group; no statistical significance or causal gene claims from exploratory fold changes."
+}

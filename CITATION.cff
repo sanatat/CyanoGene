@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you refer to this computational research portfolio, please cite it as below and cite the original data sources and studies."
+title: "CyanoGene: Integrative transcriptomic prioritization of NfsR-associated genes in Anabaena PCC 7120"
+authors:
+  - family-names: Tat
+    given-names: Sana
+version: 1.0.0
+# Portfolio date, not a journal publication date.
+date-released: 2026-12-08
+type: software
+keywords:
+  - transcriptomics
+  - cyanobacteria
+  - bioinformatics
+  - differential expression
+  - functional genomics

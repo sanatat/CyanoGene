@@ -1,0 +1,19 @@
+name: Syntax checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: r-lib/actions/setup-r@v2
+      - name: Check Python scripts
+        run: python -m compileall -q cyanogene_phase*.py
+      - name: Check Bash syntax
+        run: bash -n run_all.sh
+      - name: Parse R script
+        run: Rscript -e 'invisible(parse(file="cyanogene_phase2.R"))'

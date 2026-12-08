@@ -1,0 +1,16 @@
+locus_tag	mutant_vs_WT_log2FC	context_21h_vs_0h_log2_ratio	context_direction_relation	FOX_rank_with_position	FOX_rank_without_position	FOX_top_decile_both
+asr1405	-2.256832	2.793039	opposite_direction	59	52	true
+alr2517	-2.585231	2.902717	opposite_direction	141	126	true
+alr4329	1.27593	1.186775	same_direction	183	243	true
+asl1262	1.602167	2.056655	same_direction	272	166	true
+alr3078	-2.426837	2.652271	opposite_direction	364	252	true
+all0935	1.544235	1.139924	same_direction	553	318	false
+all4428	1.361835	2.276588	same_direction	573	514	false
+all3933	1.385939	1.197876	same_direction	680	1407	false
+alr3790	2.013486	1.936656	same_direction	731	1319	false
+asr2932	1.247219	1.102922	same_direction	1469	1458	false
+asl3253	1.594223	1.328091	same_direction	2137	1122	false
+all3325	-1.459292	-1.432405	same_direction	2359	2913	false
+all0186	1.40399	1.014839	same_direction	2617	2582	false
+asl2047	1.555241	1.084885	same_direction	3076	2842	false
+alr3330	-1.279014	-1.613173	same_direction	3732	3531	false

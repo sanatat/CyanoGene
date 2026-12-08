@@ -1,0 +1,21 @@
+{
+  "assembly": null,
+  "annotation_source": "KEGG ana",
+  "source": "https://rest.kegg.jp/list/ana",
+  "reference_sha256": "d78930bd82292ccc6f0caada65f986d8c179875fe43324d9d4c1d90d7f9772b5",
+  "modelled": 5604,
+  "FDR_lt_0.05": 318,
+  "candidates": 316,
+  "mapping_all": {
+    "matched": 5447,
+    "unmapped": 94,
+    "ambiguous": 63
+  },
+  "mapping_candidates": {
+    "matched": 309,
+    "unmapped": 4,
+    "ambiguous": 3
+  },
+  "uncharacterized_candidates": 81,
+  "limitations": "Descriptive symbol/product keyword modules, not formal enrichment. Overlapping modules; ambiguous mappings not assigned. Two replicates per group; no independent validation."
+}

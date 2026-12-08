@@ -1,0 +1,30 @@
+{
+  "taxid": "103690",
+  "source": "https://rest.uniprot.org/uniprotkb/stream?query=organism_id%3A103690&format=tsv&fields=accession%2Creviewed%2Cprotein_name%2Cgene_oln%2Corganism_id%2Clength%2Cprotein_existence%2Cxref_interpro%2Cxref_pfam%2Cxref_alphafolddb%2Cxref_pdb%2Cgo_id%2Csequence",
+  "release_metadata": {
+    "url": "https://rest.uniprot.org/uniprotkb/stream?query=organism_id%3A103690&format=tsv&fields=accession%2Creviewed%2Cprotein_name%2Cgene_oln%2Corganism_id%2Clength%2Cprotein_existence%2Cxref_interpro%2Cxref_pfam%2Cxref_alphafolddb%2Cxref_pdb%2Cgo_id%2Csequence",
+    "release": "2026_04",
+    "release_date": "04-November-2026"
+  },
+  "reference_records": 6077,
+  "reference_exact_loci": 5849,
+  "candidates": 81,
+  "mapping": {
+    "unique": 81
+  },
+  "domain_evidence": {
+    "database_family_or_domain_link": 73,
+    "no_InterPro_or_Pfam_link_returned": 8
+  },
+  "valid_protein_sequences": 81,
+  "followup_groups": {
+    "A_context_unresolved": 41,
+    "B_context_unresolved": 13,
+    "A_same_context": 12,
+    "B_context_responsive": 12,
+    "A_opposite_context": 3
+  },
+  "input_sha256": "ce74e6abca5728c712b54d325e73b09183dc0294fb704fae5ba816afa9011834",
+  "reference_sha256": "92253e4a23b0b61f314b100e9157a2002c630ca256744a2a74571c3ad7c25bb5",
+  "limitations": "Exact ordered locus tags only; database cross-references are not new domain predictions or experimental evidence. No link is not evidence of no domain or novelty. Context groups compare different perturbations; not causal or direct replication. No structure prediction performed."
+}

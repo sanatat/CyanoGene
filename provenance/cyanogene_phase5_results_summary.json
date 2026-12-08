@@ -1,0 +1,32 @@
+{
+  "accession": "GSE26633",
+  "source": "https://static-content.springer.com/esm/art%3A10.1186%2F1471-2164-12-332/MediaObjects/12864_2011_3464_MOESM1_ESM.XLS",
+  "xls_sha256": "a80ad50ecb3bdf037799fea2edc2dfa06283ba0a926c8bba68acdff503e43ac0",
+  "phase4_sha256": "faf815a7a053affb096add28ec9ac3ef549a0e6441cbd2ae765113a15d478a46",
+  "scope": "chromosome only; plasmids not evaluated",
+  "reference_loci": 5363,
+  "duplicate_reference_rows": 2,
+  "candidates": 81,
+  "matched": 65,
+  "status_counts": {
+    "low_expression_at_0_and_21h": 23,
+    "late_induced": 20,
+    "not_covered_or_unusable": 16,
+    "no_large_change": 15,
+    "late_repressed": 7
+  },
+  "priority_A_status_counts": {
+    "low_expression_at_0_and_21h": 20,
+    "not_covered_or_unusable": 13,
+    "late_induced": 13,
+    "no_large_change": 8,
+    "late_repressed": 2
+  },
+  "direction_relation": {
+    "not_assessed": 54,
+    "same_direction": 22,
+    "opposite_direction": 5
+  },
+  "rule": "21h vs 0h absolute log2 ratio >= 1 using +0.5 RPKM, max endpoint RPKM >= 2; descriptive",
+  "limitations": "Different perturbations, one sample per time point, no inferential test or direct NfsR replication. Not proof of function. Unmatched loci not classified as nonresponsive."
+}

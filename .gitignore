@@ -1,0 +1,19 @@
+# Python and local environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+# Recreated local results and upstream caches
+/cyanogene_results/
+/cyanogene_phase*_results/
+*.log
+*.rds
+.Rhistory
+.RData
+.Rproj.user/
+*.tar.gz
+*.zip
+.DS_Store
